@@ -5,7 +5,7 @@ from dotenv import load_dotenv
 
 
 load_dotenv()
-client = Groq(api_key=os.getenv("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"))
+client = Groq(api_key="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")
 
 
 st.title("LLM Chat Demo")
